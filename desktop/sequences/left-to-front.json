@@ -1,0 +1,23 @@
+{
+  "name": "left-to-front",
+  "steps": [
+    {
+      "action": "左抓",
+      "times": 1,
+      "gap": 0.25,
+      "wait": 0.5
+    },
+    {
+      "action": "前放",
+      "times": 1,
+      "gap": 0.25,
+      "wait": 0.5
+    },
+    {
+      "action": "蜷缩姿态",
+      "times": 1,
+      "gap": 0.25,
+      "wait": 0.3
+    }
+  ]
+}

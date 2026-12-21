@@ -1,0 +1,14 @@
+name: 请求私密联系方式
+description: 私密报告入口不可用时，向维护者索取联系方式。
+title: "请提供私密报告渠道"
+body:
+  - type: markdown
+    attributes:
+      value: 这个 Issue 对外公开。请保留默认标题，不要附上故障细节、日志、截图或个人联系方式。
+  - type: checkboxes
+    id: contact
+    attributes:
+      label: 联系请求
+      options:
+        - label: 请维护者提供可用的私密报告渠道。
+          required: true

@@ -1,0 +1,23 @@
+{
+  "name": "right-to-left",
+  "steps": [
+    {
+      "action": "右抓",
+      "times": 1,
+      "gap": 0.25,
+      "wait": 0.5
+    },
+    {
+      "action": "左放",
+      "times": 1,
+      "gap": 0.25,
+      "wait": 0.5
+    },
+    {
+      "action": "蜷缩姿态",
+      "times": 1,
+      "gap": 0.25,
+      "wait": 0.3
+    }
+  ]
+}

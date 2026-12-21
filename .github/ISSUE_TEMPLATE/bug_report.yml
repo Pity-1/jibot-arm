@@ -1,0 +1,59 @@
+name: Bug 报告（固件 / 上位机）
+description: 编译、烧录、界面或运行异常（一般问题）
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢报告问题。请先搜索已有 Issue，并阅读仓库 README。
+        涉及误动作、停止失效、缓冲区溢出等安全问题，请按 SECURITY.md 私密报告，不要在这里公开细节。
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及模块
+      options:
+        - firmware（STM32）
+        - desktop（Python）
+        - 两者都有
+        - 不确定
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / commit
+      placeholder: JibotHAL-20260928 / commit abc1234 / 上位机 v7
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境与硬件
+      description: 控制板、舵机连接方式（PWM / 总线）、Keil / Arm Compiler、Python、浏览器、pyserial 版本等
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤与现象
+      description: 请尽量给最小步骤，包含发送的串口帧或点击的界面操作，以及期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 报错
+      description: 请删除串口号、本机路径、个人数据等敏感信息
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，并确认不是重复问题
+          required: true
+        - label: 我已移除串口号、本机路径、个人数据等敏感信息
+          required: true
+        - label: 我确认这不是安全问题；安全问题会按 SECURITY.md 私密报告
+          required: true

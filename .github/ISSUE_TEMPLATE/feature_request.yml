@@ -1,0 +1,42 @@
+name: 功能建议
+description: 对固件协议、硬件支持或上位机界面的改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及模块
+      options:
+        - firmware（STM32）
+        - desktop（Python）
+        - 两者都有
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景 / 想解决什么问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 期望的指令、回包、界面行为或硬件前提
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影响范围与替代方案
+      description: 是否涉及引脚、定时器、Flash、已有协议兼容性或额外依赖？
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue 与文档，确认不是已有功能
+          required: true
+        - label: 我理解改动需要同步文档并考虑兼容性
+          required: true

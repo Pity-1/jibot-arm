@@ -1,0 +1,53 @@
+# STM32CubeMX and personal flashing settings
+/firmware/.mxproject
+FlyMcuConfig.ini
+
+# Keil outputs and local debugger settings
+/firmware/MDK-ARM/JibotHAL/
+/firmware/MDK-ARM/Objects/
+/firmware/MDK-ARM/Listings/
+/firmware/MDK-ARM/RTE/
+/firmware/MDK-ARM/DebugConfig/
+/firmware/MDK-ARM/*.uvoptx
+/firmware/MDK-ARM/*.uvguix.*
+/firmware/MDK-ARM/*.lst
+/firmware/MDK-ARM/*.bak
+/firmware/MDK-ARM/build_log.txt
+/firmware/MDK-ARM/build_check_log.txt
+
+# Python cache / virtual environments
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Local reports and temporary browser files
+/desktop/selftest_report.txt
+/desktop/ui_report.txt
+/desktop/ui_screenshot.png
+/desktop/model_preview.png
+_edge_tmp*/
+_diag_preview.html
+_diag_dom.html
+_3d_preview.html
+*.tmp
+
+# Backup files written next to the tools (contain device state / action data)
+actions-backup-*.txt
+动作组备份-*.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+
+# Local logs
+*.log

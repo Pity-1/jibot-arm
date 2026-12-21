@@ -1,0 +1,37 @@
+* text=auto
+
+# Source files and documentation
+*.c        text eol=lf
+*.h        text eol=lf
+*.s        text eol=lf
+*.md       text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.json     text eol=lf
+*.py       text eol=lf
+*.html     text eol=lf
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+*.ioc      text eol=lf
+*.txt      text eol=lf
+LICENSE    text eol=lf
+
+# Keep the Keil project files in the CRLF form Keil writes them
+*.uvprojx  text eol=crlf
+
+# Preserve the original Zide files and calibration data across platforms
+*.ini      -text
+/desktop/calibration.json -text
+
+# Binary libraries and firmware outputs
+*.hex      binary
+*.bin      binary
+*.axf      binary
+*.lib      binary
+*.a        binary
+*.o        binary
+*.crf      binary
+*.png      binary
+*.jpg      binary
+*.ico      binary
+*.pdf      binary
