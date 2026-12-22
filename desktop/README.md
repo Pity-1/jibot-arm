@@ -325,4 +325,4 @@ $VCAL:120,150!       单目标定：目标像素宽 120px 时实际距离 150mm
 ## 参与贡献与许可证
 
 欢迎 Issue / PR；提交前请阅读 [CONTRIBUTING.md](../CONTRIBUTING.md)，安全问题请按 [SECURITY.md](../SECURITY.md) 私密报告。
-本项目作者编写的代码与文档采用 **MIT License**，见 [LICENSE](../LICENSE)；运行时依赖 `pyserial`（BSD-3-Clause），详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+本项目作者编写的代码与文档采用 [MIT + NO CLAUDE（MITNC-1.0）](../LICENSE)。运行时依赖 `pyserial`（BSD-3-Clause），详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。更新记录见 [CHANGELOG.md](CHANGELOG.md)。

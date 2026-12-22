@@ -58,6 +58,8 @@ python ui_check.py
 
 ## 许可证
 
-- 项目作者编写的代码与文档采用 [MIT License](LICENSE)。
+项目作者编写的代码与文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，标识为 `LicenseRef-MITNC-1.0`。第 2 条将 Anthropic、其关联方和条款列明的其他主体排除在授权范围之外。因此本项目公开源码，但不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。
+
+- 此次变更前按 [MIT 许可](https://github.com/Pity-1/jibot-arm/blob/dbdbb7491e986818be80e786e1f908fca8573b9e/LICENSE) 发布的版本仍可按原条款使用。
 - ST HAL 和 CMSIS 等组件沿用各自许可证，详见[固件第三方说明](firmware/THIRD_PARTY_NOTICES.md)和[许可文本](firmware/LICENSES/)。
 - 上位机的运行时依赖为 `pyserial`（BSD-3-Clause），详见[上位机第三方说明](desktop/THIRD_PARTY_NOTICES.md)。

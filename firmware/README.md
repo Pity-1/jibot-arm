@@ -2,7 +2,7 @@
 
 面向 **Jibot 六轴机械臂 / ZL-KPZ51 控制板** 的 STM32F103C8T6 固件，当前标识为 **`JibotHAL-20261221-r2`**。基于 STM32Cube HAL 与 CubeMX，控制底座、大臂、小臂、手腕俯仰、腕部旋转和夹爪六个轴。
 
-> 本目录只包含 **STM32 主控固件** 及其文档；配套的 Python 上位机在同级 [desktop/README.md](../desktop/README.md)。K210 脚本、ESP32 语音模块等其它组件不在本次开源包中。
+> 本目录只包含 **STM32 主控固件** 及其文档；配套的 Python 上位机在同级 [desktop/README.md](../desktop/README.md)。K210 脚本、ESP32 语音模块等其它组件不在本次源码包中。
 
 > ⚠️ **首次上电/烧录前先看 [安全须知](#安全须知)**：舵机必须独立供电并与 MCU 共地；上电可能执行已保存的开机动作组；软件停止（`$DST!`）不会切断舵机电源。
 
@@ -222,4 +222,4 @@ python tests/run_tests.py
 
 ## 许可证
 
-本项目作者编写的代码与文档采用 **MIT License**，见 [LICENSE](../LICENSE)。`Drivers/` 等第三方组件沿用各自许可证（ST HAL 为 BSD-3-Clause，CMSIS 为 Apache-2.0 等），详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+本项目作者编写的代码与文档采用 [MIT + NO CLAUDE（MITNC-1.0）](../LICENSE)。`Drivers/` 等第三方组件沿用各自许可证（ST HAL 为 BSD-3-Clause，CMSIS 为 Apache-2.0 等），详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

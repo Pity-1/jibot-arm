@@ -19,4 +19,4 @@
 - [ ] 未包含 `__pycache__`、`_edge_tmp*`、`actions-backup-*.txt`、`firmware/MDK-ARM/JibotHAL/`、`FlyMcuConfig.ini` 等临时/本机文件
 - [ ] 未包含密钥、个人路径、串口号等敏感信息
 - [ ] 改动范围尽量聚焦，没有无关格式化
-- [ ] 我同意贡献以 MIT License 发布，且不包含我无权发布的内容
+- [ ] 我同意按仓库根目录 `LICENSE` 中的 MIT + NO CLAUDE（MITNC-1.0）许可发布我的贡献，并确认有权发布所提交的内容
